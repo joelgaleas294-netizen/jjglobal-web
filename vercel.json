@@ -43,7 +43,7 @@
       "has": [
         {
           "type": "host",
-          "value": "(?<sub>.*)\\.vercel\\.app"
+          "value": "(?<sub>jjglobal-[a-z0-9]+-jj-global)\\.vercel\\.app"
         }
       ],
       "destination": "https://www.jjglobalsa.com/:path*",
