@@ -191,7 +191,7 @@ header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;backgroun
 .mvc p{font-size:1.04rem}
 .mvc.m{background:var(--deep);color:#EEF5EF}.mvc.m small{color:var(--lime)}
 .mvc.v{background:var(--soft)}.mvc.v small{color:var(--lime-ink)}
-.lema{margin:.4rem 0 0;padding:.2rem 0 .2rem 1.1rem;border-left:4px solid var(--lime);font-family:var(--display);font-size:clamp(1.15rem,2.2vw,1.4rem);font-weight:600;font-style:normal;line-height:1.35;color:var(--ink)}
+.lema{margin:2.2rem auto 0;max-width:40rem;text-align:center;font-family:var(--display);font-size:clamp(1.2rem,2.4vw,1.55rem);font-weight:600;font-style:normal;line-height:1.35;color:var(--ink)}
 .vals{display:flex;flex-wrap:wrap;gap:.5rem}
 .vals span{border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;font-size:.9rem;font-weight:500}
 @media (max-width:860px){.about{grid-template-columns:1fr}}
@@ -774,6 +774,7 @@ footer{background:var(--deep);color:var(--on-dark-muted);font-size:.92rem}
       <div class="stat"><b data-count="14">14</b><span data-i18n-html="ind.3">Sellos y estándares que <strong>implementamos</strong></span></div>
       <div class="stat"><b data-count="5">5</b><span data-i18n-html="ind.4">Etapas de acompañamiento hacia la <strong>certificación</strong></span></div>
     </div>
+    <p class="lema" data-i18n="lema">«La confianza no se promete, se demuestra con datos.»</p>
   </div>
 </section>
 
@@ -788,9 +789,8 @@ footer{background:var(--deep);color:var(--on-dark-muted);font-size:.92rem}
       <div class="vals"><span data-i18n="v1">Rigor técnico</span><span data-i18n="v2">Transparencia</span><span data-i18n="v3">Arraigo territorial</span><span data-i18n="v4">Innovación</span></div>
     </div>
     <div class="mv">
-      <div class="mvc m"><small data-i18n="m.k">Misión</small><p data-i18n="m.p">Impulsar la sostenibilidad de empresas, organizaciones productoras y cadenas de valor mediante servicios ambientales, gestión del carbono y agricultura climáticamente inteligente, con rigor técnico, conocimiento del territorio y resultados medibles alineados con los ODS.</p></div>
-      <div class="mvc v"><small data-i18n="vi.k">Visión</small><p data-i18n="vi.p">Ser en 2030 la firma de referencia en Centroamérica en sostenibilidad corporativa y gestión productiva baja en carbono, reconocida por transformar cadenas de valor rurales en modelos competitivos, resilientes y con impacto demostrable.</p></div>
-      <p class="lema" data-i18n="lema">«La confianza no se promete, se demuestra con datos.»</p>
+      <div class="mvc m"><small data-i18n="m.k">Misión</small><p data-i18n="m.p">Integrar la sostenibilidad en las cadenas globales de valor, desde el origen hasta la industria, con soluciones de acción climática, adaptabilidad productiva, debida diligencia, certificación y tecnología que convierten cada compromiso en un hecho comprobable. JJ Global actúa con responsabilidad y comunica con transparencia, porque la confianza no se promete, se demuestra con datos.</p></div>
+      <div class="mvc v"><small data-i18n="vi.k">Visión</small><p data-i18n="vi.p">Transformar para 2035 la manera en que la industria se relaciona con sus orígenes, como referente en sostenibilidad corporativa y acción climática en los mercados que marcan el rumbo del comercio internacional, con ARRAIGO Certified como el sello que eligen las empresas que demuestran lo que declaran.</p></div>
     </div>
   </div>
 </section>
@@ -1393,8 +1393,8 @@ const EN={"cc.t":"Carbon <span>footprint calculator</span>","n.calc":"Carbon cal
 "ab.p1":"<strong>JJ Global S.A.</strong> is a Honduran company based in Corquín, Copán, in the heart of the western coffee region. We help companies, cooperatives, producer organizations and development projects build sustainability into their operations and across their value chain.",
 "ab.p2":"We bring together environmental management, climate science and field knowledge, with a team that works in the office and on the farm.",
 "v1":"Technical rigor","v2":"Transparency","v3":"Local roots","v4":"Innovation",
-"m.k":"Mission","m.p":"To advance the sustainability of companies, producer organizations and value chains through environmental services, carbon management and climate-smart agriculture, with technical rigor, local knowledge and measurable results aligned with the SDGs.",
-"vi.k":"Vision","vi.p":"By 2030, to be Central America's reference firm in corporate sustainability and low-carbon productive management, recognized for turning rural value chains into competitive, resilient models with proven impact.",
+"m.k":"Mission","m.p":"To integrate sustainability into global value chains, from origin to industry, with climate action, productive adaptability, due diligence, certification and technology solutions that turn every commitment into a verifiable fact. JJ Global acts responsibly and communicates transparently, because trust is not promised; it is proven with data.",
+"vi.k":"Vision","vi.p":"By 2035, to transform the way industry relates to its origins, as a benchmark in corporate sustainability and climate action in the markets that set the course of international trade, with ARRAIGO Certified as the seal chosen by companies that prove what they claim.",
 "s.t":"Our <span>services</span>","s.p":"Five lines that can be contracted on their own or combined into a sustainability program built for your organization.",
 "l1.p":"For companies that need to manage their environmental, social and governance performance, and prove it.",
 "l1.a":"ESG strategy and sustainability reporting","l1.ad":"Materiality, indicators and reports under GRI standards.",
