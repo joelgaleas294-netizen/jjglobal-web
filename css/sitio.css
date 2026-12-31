@@ -211,6 +211,7 @@ textarea{min-height:124px;resize:vertical}
 .vias{display:grid;gap:0;border-top:1px solid rgba(255,255,255,.22)}
 .vias div{display:grid;grid-template-columns:minmax(0,10.5rem) minmax(0,1fr);gap:4px 14px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.22)}
 .vias dt{color:var(--claro)}.vias dd,.vias dd a{color:#fff;font-weight:600;text-underline-offset:4px;overflow-wrap:anywhere}
+@media(max-width:560px){.vias>div{grid-template-columns:minmax(0,1fr)!important;gap:2px!important}}
 @media(max-width:480px){.vias div{grid-template-columns:minmax(0,1fr)}}
 
 /* artículos y textos legales */
