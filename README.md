@@ -1,11 +1,13 @@
-# JJ Global S.A. · Sitio web
+# JJ Global, sitio web
 
-Sitio corporativo de JJ Global S.A. (Corquín, Copán, Honduras).
+Sitio estático, sin compilación en Vercel. Dominio: https://www.jjglobalsa.com
 
-- `index.html`: sitio principal (español e inglés).
-- `blog/*.html`: una página por artículo, con título y descripción propios para buscadores.
-- `guia-cafe-libre-deforestacion.pdf`: guía descargable.
-- `og-jjglobal.jpg`: imagen para vista previa en redes sociales.
-- `robots.txt`: permite la indexación.
+Las páginas se generan con `python3 fuente/generar.py` (solo Python, sin dependencias). No edite los HTML a mano, porque se sobrescriben.
 
-Despliegue: Vercel (sitio estático, sin compilación). Dominio: https://www.jjglobalsa.com (jjglobalsa.com redirige a www). `sitemap.xml` y `robots.txt` usan el dominio definitivo.
+- `fuente/textos.json`: textos en español e inglés.
+- `fuente/paginas.py`: estructura y contenido de cada página.
+- `fuente/generar.py`: encabezado, pie, formulario y plantilla.
+- `css/sitio.css`, `js/`: diseño y herramientas.
+- `en/`: versión en inglés. `blog/`: artículos, conservan sus direcciones.
+- `firma/qr-jjglobalsa.png`: no mover ni borrar, lo usan las firmas de correo.
+- `fuente/articulos/` y `fuente/terminos-origen.html`: textos originales.

@@ -1,15 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.jjglobalsa.com/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://www.jjglobalsa.com/blog/aci.html</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://www.jjglobalsa.com/blog/cafe.html</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://www.jjglobalsa.com/blog/cert.html</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://www.jjglobalsa.com/blog/clima.html</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://www.jjglobalsa.com/blog/huella.html</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://www.jjglobalsa.com/blog/ihcafe.html</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://www.jjglobalsa.com/blog/ods.html</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://www.jjglobalsa.com/blog/oic-circular.html</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://www.jjglobalsa.com/blog/oic-clima.html</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://www.jjglobalsa.com/blog/suelo.html</loc><lastmod>2026-10-13</lastmod></url>
-<url><loc>https://www.jjglobalsa.com/terminos.html</loc><lastmod>2026-10-13</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.jjglobalsa.com/</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/"/></url>
+  <url><loc>https://www.jjglobalsa.com/en/</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/"/></url>
+  <url><loc>https://www.jjglobalsa.com/servicios.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/servicios.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/servicios.html"/></url>
+  <url><loc>https://www.jjglobalsa.com/en/servicios.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/servicios.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/servicios.html"/></url>
+  <url><loc>https://www.jjglobalsa.com/certificaciones.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/certificaciones.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/certificaciones.html"/></url>
+  <url><loc>https://www.jjglobalsa.com/en/certificaciones.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/certificaciones.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/certificaciones.html"/></url>
+  <url><loc>https://www.jjglobalsa.com/carbono.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/carbono.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/carbono.html"/></url>
+  <url><loc>https://www.jjglobalsa.com/en/carbono.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/carbono.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/carbono.html"/></url>
+  <url><loc>https://www.jjglobalsa.com/plataformas.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/plataformas.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/plataformas.html"/></url>
+  <url><loc>https://www.jjglobalsa.com/en/plataformas.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/plataformas.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/plataformas.html"/></url>
+  <url><loc>https://www.jjglobalsa.com/herramientas.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/herramientas.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/herramientas.html"/></url>
+  <url><loc>https://www.jjglobalsa.com/en/herramientas.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/herramientas.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/herramientas.html"/></url>
+  <url><loc>https://www.jjglobalsa.com/nosotros.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/nosotros.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/nosotros.html"/></url>
+  <url><loc>https://www.jjglobalsa.com/en/nosotros.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/nosotros.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/nosotros.html"/></url>
+  <url><loc>https://www.jjglobalsa.com/blog/</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/blog/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/blog/"/></url>
+  <url><loc>https://www.jjglobalsa.com/en/blog/</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/blog/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/blog/"/></url>
+  <url><loc>https://www.jjglobalsa.com/terminos.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/terminos.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/terminos.html"/></url>
+  <url><loc>https://www.jjglobalsa.com/en/terminos.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/terminos.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/terminos.html"/></url>
+  <url><loc>https://www.jjglobalsa.com/privacidad.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/privacidad.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/privacidad.html"/></url>
+  <url><loc>https://www.jjglobalsa.com/en/privacidad.html</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://www.jjglobalsa.com/privacidad.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.jjglobalsa.com/en/privacidad.html"/></url>
+  <url><loc>https://www.jjglobalsa.com/blog/suelo.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.jjglobalsa.com/blog/ihcafe.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.jjglobalsa.com/blog/oic-circular.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.jjglobalsa.com/blog/oic-clima.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.jjglobalsa.com/blog/clima.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.jjglobalsa.com/blog/cafe.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.jjglobalsa.com/blog/aci.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.jjglobalsa.com/blog/huella.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.jjglobalsa.com/blog/cert.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.jjglobalsa.com/blog/ods.html</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>

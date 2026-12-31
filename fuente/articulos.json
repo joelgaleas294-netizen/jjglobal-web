@@ -1,0 +1,132 @@
+[
+ {
+  "id": "suelo",
+  "cat": "suelo",
+  "t": [
+   "Cambio de uso de suelo en Honduras: 900.000 hectáreas de bosque en 11 años",
+   "Land-use change in Honduras: 900,000 hectares of forest in 11 years"
+  ],
+  "x": [
+   "Entre 2013 y 2024 el país pasó de 6,6 a 5,7 millones de hectáreas de bosque. Qué está detrás y qué significa para las cadenas de café y cacao.",
+   "Between 2013 and 2024 forest cover fell from 6.6 to 5.7 million hectares. What is behind it and what it means for coffee and cocoa chains."
+  ],
+  "min": 2
+ },
+ {
+  "id": "ihcafe",
+  "cat": "cafe",
+  "t": [
+   "Cosecha 2025-2026: lo que dicen las cifras del IHCAFE",
+   "2025-2026 harvest: what IHCAFE figures say"
+  ],
+  "x": [
+   "Honduras exportó 7,3 millones de quintales y recibió 2.285 millones de dólares. Las oportunidades y los riesgos detrás del buen año.",
+   "Honduras exported 7.3 million quintales for US$2.285 billion. Opportunities and risks behind a good year."
+  ],
+  "min": 2
+ },
+ {
+  "id": "oic-circular",
+  "cat": "cafe",
+  "t": [
+   "Más allá del grano: la economía circular del café según la OIC",
+   "Beyond the bean: the ICO on coffee's circular economy"
+  ],
+  "x": [
+   "El procesamiento del café genera más de 40 millones de toneladas de residuos; el 72 % queda en los países productores. Una oportunidad para las fincas.",
+   "Coffee processing generates over 40 million tonnes of waste; 72% stays in producing countries. An opportunity for farms."
+  ],
+  "min": 2
+ },
+ {
+  "id": "oic-clima",
+  "cat": "clima",
+  "t": [
+   "El clima ya mueve la producción mundial de café: lectura del informe de la OIC",
+   "Weather is already moving world coffee output: reading the ICO report"
+  ],
+  "x": [
+   "Sequías, lluvias en exceso y heladas explican las variaciones de producción en los grandes países cafetaleros. Honduras creció pese a la roya y las lluvias.",
+   "Droughts, excess rain and frost explain output swings in major producers. Honduras grew despite rust and rain."
+  ],
+  "min": 2
+ },
+ {
+  "id": "clima",
+  "cat": "clima",
+  "t": [
+   "1,55 °C: lo que el calentamiento global le está haciendo a la agricultura",
+   "1.55 °C: what global warming is doing to agriculture"
+  ],
+  "x": [
+   "2024 fue el primer año en superar 1,5 °C sobre la era preindustrial. Qué significa cada décima de grado para los cultivos de Centroamérica.",
+   "2024 was the first year above 1.5 °C over pre-industrial levels. What every tenth of a degree means for Central American crops."
+  ],
+  "min": 2
+ },
+ {
+  "id": "cafe",
+  "cat": "cafe",
+  "t": [
+   "El café frente al cambio climático: la frontera del cultivo se mueve",
+   "Coffee and climate change: the growing frontier is moving"
+  ],
+  "x": [
+   "Un estudio de CIAT proyecta que gran parte de las zonas cálidas y secas dejarán de ser aptas para el arábica hacia 2050.",
+   "A CIAT study projects that much of today's hot, dry arabica land will become unsuitable by 2050."
+  ],
+  "min": 2
+ },
+ {
+  "id": "aci",
+  "cat": "agri",
+  "t": [
+   "Agricultura climáticamente inteligente: tres resultados en la misma parcela",
+   "Climate-smart agriculture: three results on the same plot"
+  ],
+  "x": [
+   "Producir más, resistir mejor el clima y emitir menos. Cómo se aplica el enfoque de la FAO en café y cacao.",
+   "Produce more, withstand the climate better and emit less. How the FAO approach applies to coffee and cocoa."
+  ],
+  "min": 2
+ },
+ {
+  "id": "huella",
+  "cat": "carbono",
+  "t": [
+   "Huella de carbono del café: por dónde empezar",
+   "Coffee's carbon footprint: where to start"
+  ],
+  "x": [
+   "Qué se mide, qué normas aplican y cuáles son las fuentes de emisión más importantes en la finca y el beneficio.",
+   "What is measured, which standards apply and the main emission sources at farm and mill."
+  ],
+  "min": 2
+ },
+ {
+  "id": "cert",
+  "cat": "cert",
+  "t": [
+   "¿Qué certificación le conviene a su finca o cooperativa?",
+   "Which certification is right for your farm or cooperative?"
+  ],
+  "x": [
+   "Orgánico, Rainforest Alliance, Comercio Justo, Bird Friendly: cómo elegir según el mercado y la capacidad de la organización.",
+   "Organic, Rainforest Alliance, Fair Trade, Bird Friendly: how to choose by market and organizational capacity."
+  ],
+  "min": 2
+ },
+ {
+  "id": "ods",
+  "cat": "ods",
+  "t": [
+   "Los ODS en la cadena de valor: de la etiqueta a la gestión",
+   "The SDGs in the value chain: from label to management"
+  ],
+  "x": [
+   "Cómo pasar de declarar contribuciones a los Objetivos de Desarrollo Sostenible a medirlas con indicadores reales.",
+   "How to move from claiming SDG contributions to measuring them with real indicators."
+  ],
+  "min": 2
+ }
+]
