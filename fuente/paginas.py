@@ -159,7 +159,7 @@ def todo():
             donde("blog/x.html"); viejo=(F/"articulos"/(p["id"]+".html")).read_text()
             s2=lambda s:s.replace("JJ Global S.A.","JJ Global").replace("<em>","").replace("</em>","")
             cu=s2(re.search(r"<article>(.*?)</article>",viejo,re.S)[1])
-            meta=re.search(r'<p class="meta">(.*?)</p>',cu)[1].replace(" · ",", ");cu=re.sub(r'<p class="meta">.*?</p>\s*<h1>.*?</h1>',"",cu,flags=re.S)
+            meta=re.search(r'<p class="meta">(.*?)</p>',cu)[1].replace(" · ",", ");meta=re.sub(r"(\w+) (20\d\d)",lambda m:m[1].lower()+" de "+m[2],meta);cu=re.sub(r'<p class="meta">.*?</p>\s*<h1>.*?</h1>',"",cu,flags=re.S)
             desc=html.unescape(re.search(r'name="description" content="([^"]*)"',viejo)[1]);tit=p["t"][0]
             i=ART.index(p);sig=[ART[(i+k)%len(ART)] for k in (1,2,3)]
             ldj=re.search(r'<script type="application/ld\+json">.*?</script>',viejo,re.S)[0].replace("JJ Global S.A.","JJ Global")

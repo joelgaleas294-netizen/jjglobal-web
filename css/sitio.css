@@ -112,7 +112,7 @@ p{text-wrap:pretty}
 @media(max-width:860px){.duo{grid-template-columns:minmax(0,1fr)}}
 .pila{display:grid;gap:18px;align-content:start}
 .plat{display:grid;gap:16px;align-content:start}
-.plat img[src*="tecnologia"]{object-position:50% 72%}
+.plat img[src*="tecnologia"]{object-position:50% 45%}
 .plat img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:8px;background:#fff}
 .lista{list-style:none;display:grid;gap:11px}
 .lista li{padding-left:28px;position:relative}
