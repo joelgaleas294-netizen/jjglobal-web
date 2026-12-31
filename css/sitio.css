@@ -4,6 +4,9 @@
 html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff;color:var(--tinta);font:400 1.0625rem/1.6 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
 img,svg{display:block;max-width:100%}
+img{height:auto}
+/* barra que Vercel añade solo en vistas previas */
+vercel-live-feedback{display:none!important}
 a{color:inherit}
 h1,h2,h3,p,ul,ol,figure,dl,dd,fieldset{margin:0;padding:0}
 fieldset{border:0}
@@ -108,7 +111,7 @@ p{text-wrap:pretty}
 @media(max-width:860px){.duo{grid-template-columns:minmax(0,1fr)}}
 .pila{display:grid;gap:18px;align-content:start}
 .plat{display:grid;gap:16px;align-content:start}
-.plat img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:8px;background:#fff}
+.plat img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:8px;background:#fff}
 .lista{list-style:none;display:grid;gap:11px}
 .lista li{padding-left:28px;position:relative}
 .lista li::before{content:"";position:absolute;left:3px;top:.42em;width:12px;height:6px;border:solid var(--verde);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
@@ -158,7 +161,7 @@ p{text-wrap:pretty}
 .tarj span{color:var(--gris);font-size:1rem}
 .bosque .tarj span{color:var(--claro)}
 .capt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.capt img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--linea)}
+.capt img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--linea)}
 .capt figcaption{font-size:.96rem;color:var(--gris);margin-top:9px}
 @media(max-width:760px){.capt{grid-template-columns:minmax(0,1fr)}}
 
